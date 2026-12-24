@@ -1,122 +1,43 @@
-# Hi, I'm Muhammad Haris Nawaz 👋
+# Muhammad Haris Nawaz
 
-## Senior Cybersecurity Engineer | SOC | Detection Engineering | SIEM | Incident Response
+**Cybersecurity Engineer | Cloud Security | DevSecOps | Detection Engineering**
 
-Cybersecurity professional with **15+ years of experience** in Security Operations, SOC management, SIEM, network security, vulnerability management, threat detection, incident response, and security engineering.
+I work across security operations, detection engineering, network security and vulnerability management. Over the past 15+ years, I have worked on security monitoring, incident investigation, SOC operations and security engineering.
 
-My focus is on building and improving security operations capabilities through **detection engineering, threat hunting, security monitoring, incident investigation, and cloud security**.
+I use this repository to document practical work: small labs, infrastructure-as-code examples, security checks and the reasoning behind design decisions. I keep lab work separate from production experience and identify anything that is simulated or still in progress.
 
-This GitHub documents practical security engineering labs, detection logic, KQL queries, investigation workflows, and security research developed in simulated or authorized environments.
+## Areas of focus
 
----
+- Security operations, SIEM engineering and incident response
+- Microsoft Sentinel, Defender, KQL and Entra ID
+- Detection engineering, Sigma and MITRE ATT&CK
+- AWS security foundations, Terraform and CI/CD security
+- ISO/IEC 27001 and SOC 2 control documentation
 
-## 🛡️ Security Engineering Focus
+## Selected work
 
-- 🔎 Detection Engineering
-- 🛡️ Security Operations & SOC
-- 📊 SIEM Engineering
-- 🎯 Threat Detection & Threat Hunting
-- 🚨 Incident Response & Investigation
-- ☁️ Cloud Security
-- 🔐 Network & Infrastructure Security
-- ⚠️ Vulnerability Management
-- 🔧 Security Monitoring & Hardening
+| Project | Focus |
+|---|---|
+| [AWS Secure Cloud Foundation](./projects/aws-secure-cloud-foundation/) | Terraform example for a private S3 bucket, encryption, versioning, public-access blocking and CI security checks |
+| [Microsoft Sentinel Detection Engineering](https://github.com/harisparacha75/sentinel-detection-engineering) | KQL detections, investigation notes and threat-hunting work |
+| [Security Compliance Frameworks](https://github.com/harisparacha75/Security-compliance-frameworks) | Illustrative ISO/IEC 27001 and SOC 2 documentation, control mapping and validation |
 
+## Tools and technologies
 
----
+AWS · Terraform · GitHub Actions · Checkov · Microsoft Sentinel · Microsoft Defender · KQL · IBM QRadar · Sigma · YARA · MITRE ATT&CK
 
-## 🔧 Security Technology Stack
+## Certifications
 
-### SIEM & Security Operations
+- CISSP — ISC2
+- Microsoft Certified: Security Operations Analyst Associate (SC-200)
+- Juniper JNCIA, JNCIS and JNCIS-ENT
+- IBM QRadar training certification
 
-`Microsoft Sentinel` `IBM QRadar` `Microsoft Defender`
+## How I document projects
 
-### Detection & Threat Hunting
+I aim to make each repository useful to another engineer. That means including the problem, assumptions, architecture, security decisions, validation steps and known limitations. I do not describe a lab as production experience, and I do not claim a control or deployment is complete unless I have tested it.
 
-`KQL` `Sigma` `YARA` `MITRE ATT&CK`
+## Contact
 
-### Cloud & Identity Security
-
-`Microsoft Azure` `Microsoft Entra ID`
-
-### Security Engineering
-
-`Network Security` `Vulnerability Management` `Incident Response`
-`Security Monitoring` `Threat Detection` `Security Hardening`
-
----
-
-## 🚀 Featured Security Engineering Work
-
-### 🔎 Microsoft Sentinel Detection Engineering Lab
-
-A practical security engineering lab focused on:
-
-- Microsoft Sentinel detection development
-- KQL query development and optimization
-- Threat hunting
-- Security event investigation
-- MITRE ATT&CK mapping
-- False-positive analysis
-- Detection tuning
-- Incident investigation workflows
-
-👉 [View the Microsoft Sentinel Detection Engineering Lab](https://github.com/harisparacha75/sentinel-detection-engineering)
-
----
-
-## 🎯 Current Technical Focus
-
-I am continuously developing hands-on capabilities in:
-
-- Microsoft Sentinel & KQL
-- Detection Engineering
-- Threat Hunting
-- Microsoft Defender & EDR
-- Incident Response
-- MITRE ATT&CK
-- Cloud Security
-- Security Monitoring
-- Vulnerability Management
-  
----
-
----
-
-## 📘 Currently Learning
-
-### DevSecOps
-
-I am currently expanding my DevOps foundation into **DevSecOps**, with a focus on understanding how security is integrated into development and delivery workflows.
-
-Current learning areas include:
-
-- Secure CI/CD concepts
-- Security automation
-- Application security fundamentals
-- Dependency and vulnerability scanning
-- Container security fundamentals
-- Security integration into development workflows
-
-## 🧪 Security Engineering Methodology
-
-My approach to detection and investigation follows a structured workflow:
-
-```text
-Threat Behavior
-      ↓
-Telemetry
-      ↓
-Detection Hypothesis
-      ↓
-Detection Logic / KQL
-      ↓
-Alert Generation
-      ↓
-Triage & Investigation
-      ↓
-MITRE ATT&CK Mapping
-      ↓
-False Positive Analysis
-      ↓
-Detection Tuning
+- GitHub: [harisparacha75](https://github.com/harisparacha75)
+- LinkedIn: [Muhammad Haris Nawaz](https://www.linkedin.com/in/muhammad-haris-ceh-cissp-24492a256/)
