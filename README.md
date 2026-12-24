@@ -1,30 +1,35 @@
 # Muhammad Haris Nawaz
 
-**Cybersecurity Engineer | Cloud Security | DevSecOps | Detection Engineering**
+**Cybersecurity Engineer | DevSecOps | Cloud Security | Detection Engineering**
 
-I work across security operations, detection engineering, network security and vulnerability management. Over the past 15+ years, I have worked on security monitoring, incident investigation, SOC operations and security engineering.
+I have 15+ years of experience across security operations, SOC management, network security, vulnerability management and detection engineering. This GitHub profile brings together practical technical work, lab exercises and security documentation.
 
-I use this repository to document practical work: small labs, infrastructure-as-code examples, security checks and the reasoning behind design decisions. I keep lab work separate from production experience and identify anything that is simulated or still in progress.
-
-## Areas of focus
-
-- Security operations, SIEM engineering and incident response
-- Microsoft Sentinel, Defender, KQL and Entra ID
-- Detection engineering, Sigma and MITRE ATT&CK
-- AWS security foundations, Terraform and CI/CD security
-- ISO/IEC 27001 and SOC 2 control documentation
+I prefer to show the actual files, configuration and current project status. Where a lab is incomplete or a result has not been verified, I say so rather than presenting it as a finished deployment.
 
 ## Selected work
 
-| Project | Focus |
-|---|---|
-| [AWS Secure Cloud Foundation](./projects/aws-secure-cloud-foundation/) | Terraform example for a private S3 bucket, encryption, versioning, public-access blocking and CI security checks |
-| [Microsoft Sentinel Detection Engineering](https://github.com/harisparacha75/sentinel-detection-engineering) | KQL detections, investigation notes and threat-hunting work |
-| [Security Compliance Frameworks](https://github.com/harisparacha75/Security-compliance-frameworks) | Illustrative ISO/IEC 27001 and SOC 2 documentation, control mapping and validation |
+### AWS DevSecOps CI/CD pipeline
+[View project notes](./projects/aws-devsecops-ci-pipeline/)
 
-## Tools and technologies
+Hands-on learning work with AWS CodeCommit, CodeBuild, Maven, SonarCloud, Quality Gates and JaCoCo coverage reporting. The SonarCloud coverage issue is still being validated; a passing pipeline is not claimed.
 
-AWS · Terraform · GitHub Actions · Checkov · Microsoft Sentinel · Microsoft Defender · KQL · IBM QRadar · Sigma · YARA · MITRE ATT&CK
+### Microsoft Sentinel detection engineering
+[Open repository](https://github.com/harisparacha75/sentinel-detection-engineering)
+
+Four documented KQL detections covering brute-force authentication, password spraying, impossible travel and suspicious PowerShell activity. Includes query files, data-source notes and MITRE ATT&CK references.
+
+### Security compliance frameworks
+[Open repository](https://github.com/harisparacha75/Security-compliance-frameworks)
+
+An illustrative documentation project covering ISO/IEC 27001:2022 and SOC 2: risk assessment, control registers, policies, evidence registers, a framework crosswalk and automated repository validation. The repository marks controls as planned examples; it does not claim certification, implementation or an audit.
+
+## Technical areas
+
+- **AWS and DevSecOps:** CodeCommit, CodeBuild, Maven, SonarCloud and CI/CD
+- **Microsoft security:** Sentinel, Defender, Entra ID and KQL
+- **Detection engineering:** MITRE ATT&CK, Sigma, threat hunting and detection tuning
+- **Security operations:** SIEM, incident response, vulnerability management and SOC processes
+- **Governance:** ISO/IEC 27001, SOC 2, risk assessment and control documentation
 
 ## Certifications
 
@@ -33,9 +38,9 @@ AWS · Terraform · GitHub Actions · Checkov · Microsoft Sentinel · Microsoft
 - Juniper JNCIA, JNCIS and JNCIS-ENT
 - IBM QRadar training certification
 
-## How I document projects
+## How to read this portfolio
 
-I aim to make each repository useful to another engineer. That means including the problem, assumptions, architecture, security decisions, validation steps and known limitations. I do not describe a lab as production experience, and I do not claim a control or deployment is complete unless I have tested it.
+Each project should explain its purpose, architecture, prerequisites, implementation, validation and limitations. Lab work is labelled as lab work. Professional experience is described separately from public demonstrations.
 
 ## Contact
 
