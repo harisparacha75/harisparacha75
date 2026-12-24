@@ -1,0 +1,9 @@
+# Replace this with a globally unique name before an optional deployment.
+bucket_name = "replace-with-a-unique-lab-bucket-name"
+
+# Optional:
+# aws_region  = "us-east-1"
+# environment = "lab"
+# tags = {
+#   Owner = "portfolio-lab"
+# }
