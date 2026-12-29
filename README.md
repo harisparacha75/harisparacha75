@@ -1,46 +1,53 @@
 # Muhammad Haris Nawaz
 
-**Cybersecurity Engineer | DevSecOps | Cloud Security | Detection Engineering**
+**Cybersecurity Engineer | AWS DevSecOps | Cloud Security | Detection Engineering**
 
-I have 15+ years of experience across security operations, SOC management, network security, vulnerability management and detection engineering. This GitHub profile brings together practical technical work, lab exercises and security documentation.
+I have 15+ years of experience across security operations, SOC management, network security, vulnerability management and detection engineering. My GitHub is where I document practical security work, lab exercises and the decisions behind them.
 
-I prefer to show the actual files, configuration and current project status. Where a lab is incomplete or a result has not been verified, I say so rather than presenting it as a finished deployment.
+I keep the status of each project clear. If a lab is still being tested, I say so. If a result has not been verified, I don't present it as a successful deployment.
 
-## Selected work
+## Featured projects
 
-### AWS DevSecOps CI/CD pipeline
-[View project notes](./projects/aws-devsecops-ci-pipeline/)
+### AWS DevSecOps and Cloud Security
+[Open the course portfolio](./projects/aws-devsecops-course-portfolio/)
 
-Hands-on learning work with AWS CodeCommit, CodeBuild, Maven, SonarCloud, Quality Gates and JaCoCo coverage reporting. The SonarCloud coverage issue is still being validated; a passing pipeline is not claimed.
+Portfolio based on the completed Udemy course *AWS Security: DevSecOps & AWS Security Services & Terraform*. It covers the AWS source-to-build workflow, IAM, code quality and security scanning, Terraform, CSPM and EKS security. The documentation separates practical work already recorded from course topics where implementation evidence still needs to be added.
+
+### AWS CI/CD build and code-quality exercise
+[Open project notes](./projects/aws-devsecops-ci-pipeline/)
+
+Hands-on work with AWS CodeCommit, CodeBuild, Maven, SonarCloud and JaCoCo. The SonarCloud coverage issue is documented as unresolved until a successful report is verified.
 
 ### Microsoft Sentinel detection engineering
 [Open repository](https://github.com/harisparacha75/sentinel-detection-engineering)
 
-Four documented KQL detections covering brute-force authentication, password spraying, impossible travel and suspicious PowerShell activity. Includes query files, data-source notes and MITRE ATT&CK references.
+KQL detection examples for brute-force authentication, password spraying, impossible travel and suspicious PowerShell activity, with notes on data sources and investigation considerations.
 
 ### Security compliance frameworks
 [Open repository](https://github.com/harisparacha75/Security-compliance-frameworks)
 
-An illustrative documentation project covering ISO/IEC 27001:2022 and SOC 2: risk assessment, control registers, policies, evidence registers, a framework crosswalk and automated repository validation. The repository marks controls as planned examples; it does not claim certification, implementation or an audit.
+Illustrative ISO/IEC 27001:2022 and SOC 2 documentation, including risk assessment, control registers, policies, evidence registers and framework mapping. The repository does not claim certification or an external audit.
 
 ## Technical areas
 
-- **AWS and DevSecOps:** CodeCommit, CodeBuild, Maven, SonarCloud and CI/CD
+- **AWS and DevSecOps:** CodeCommit, CodeBuild, CodePipeline concepts, IAM, Terraform and CI/CD security
+- **Cloud security:** AWS security services, CSPM concepts and infrastructure scanning
+- **Application and dependency security:** SonarCloud, Snyk concepts, Maven and JaCoCo
 - **Microsoft security:** Sentinel, Defender, Entra ID and KQL
 - **Detection engineering:** MITRE ATT&CK, Sigma, threat hunting and detection tuning
 - **Security operations:** SIEM, incident response, vulnerability management and SOC processes
-- **Governance:** ISO/IEC 27001, SOC 2, risk assessment and control documentation
 
-## Certifications
+## Certifications and training
 
 - CISSP — ISC2
 - Microsoft Certified: Security Operations Analyst Associate (SC-200)
 - Juniper JNCIA, JNCIS and JNCIS-ENT
 - IBM QRadar training certification
+- Completed: *AWS Security: DevSecOps & AWS Security Services & Terraform* (Udemy)
 
-## How to read this portfolio
+## How I approach project documentation
 
-Each project should explain its purpose, architecture, prerequisites, implementation, validation and limitations. Lab work is labelled as lab work. Professional experience is described separately from public demonstrations.
+I try to make each repository useful to another engineer. I include the objective, architecture, relevant configuration, validation steps and limitations. Lab exercises are labelled as lab work, and professional experience is kept separate from course exercises.
 
 ## Contact
 
