@@ -13,10 +13,10 @@ I keep the status of each project clear. If a lab is still being tested, I say s
 
 Portfolio based on the completed Udemy course *AWS Security: DevSecOps & AWS Security Services & Terraform*. It covers the AWS source-to-build workflow, IAM, code quality and security scanning, Terraform, CSPM and EKS security. The documentation separates practical work already recorded from course topics where implementation evidence still needs to be added.
 
-### AWS CI/CD build and code-quality exercise
-[Open project notes](./projects/aws-devsecops-ci-pipeline/)
+### AWS end-to-end DevSecOps pipeline
+[Open project and lab evidence](./projects/aws-devsecops-end-to-end-pipeline/)
 
-Hands-on work with AWS CodeCommit, CodeBuild, Maven, SonarCloud and JaCoCo. The SonarCloud coverage issue is documented as unresolved until a successful report is verified.
+Hands-on work with AWS CodeCommit, CodeBuild, Maven, SonarCloud, JaCoCo, Snyk and OWASP ZAP. Includes a successful CodeBuild run, a passed SonarCloud quality gate with 29.2% coverage, and a documented ZAP demonstration report. Findings and evidence gaps are clearly identified.
 
 ### Microsoft Sentinel detection engineering
 [Open repository](https://github.com/harisparacha75/sentinel-detection-engineering)
