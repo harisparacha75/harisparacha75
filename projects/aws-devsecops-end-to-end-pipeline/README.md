@@ -46,7 +46,7 @@ I generated an OWASP ZAP HTML report using ZAP 2.16.0. The report identifies `ht
 
 The report includes observations such as missing or incomplete HTTP security headers. Since the target is the example.com demonstration site, these results must not be interpreted as findings from an application I own or a production system.
 
-An S3 bucket named `haris-devsecops-zap-reports-699037165711` was created for report storage, and the console screenshot shows the `zap-reports/` prefix. The screenshot confirms the bucket location and prefix, but does not establish that the HTML report object itself was uploaded successfully.
+An S3 bucket created for this lab was intended for report storage, and the console screenshot shows a `zap-reports/` prefix. The account-specific bucket name is intentionally omitted from this public documentation. The screenshot confirms the bucket location and prefix, but does not establish that the HTML report object itself was uploaded successfully.
 
 ## Workflow at a glance
 
