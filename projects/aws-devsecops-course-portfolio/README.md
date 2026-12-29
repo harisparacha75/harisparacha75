@@ -20,7 +20,7 @@ I wanted one place where someone reviewing my GitHub could understand the workfl
 | Area | Work documented | Current status |
 |---|---|---|
 | CodeCommit | Repository setup and Git authentication troubleshooting | Hands-on work discussed and documented |
-| CodeBuild | Build project and build configuration | Hands-on work discussed and documented |
+| CodeBuild | Configured and ran AWS CodeBuild projects. A captured `AWSProjectBuild-2` build (build #11) completed successfully; all listed phases passed, including `BUILD` and `UPLOAD_ARTIFACTS`. CodeBuild also discovered JUnit and JaCoCo XML reports. | Successful build evidence recorded; see [CodeBuild validation](./docs/codebuild-validation.md) |
 | Maven | Java build and test workflow | Commands and project configuration reviewed |
 | SonarCloud | Scanner integration and quality analysis | Configuration work documented |
 | JaCoCo | XML coverage report path and 0% coverage troubleshooting | Issue recorded; final passing result not yet verified |
